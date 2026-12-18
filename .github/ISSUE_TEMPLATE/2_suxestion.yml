@@ -1,0 +1,14 @@
+name: Facer unha suxestión
+description: Unha idea para que Lalín en Pleno sexa máis útil.
+title: "Suxestión: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta suxestión é pública:** non poñas teléfonos, correos nin datos persoais.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Que mellorarías?
+    validations:
+      required: true

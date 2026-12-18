@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lalín en Pleno — Pleno do 2023-10-27 (documento non oficial)</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20role%3D%22img%22%20aria-label%3D%22Lal%C3%ADn%20en%20Pleno%22%3E%3Cpath%20d%3D%22M14%2014%20H86%20A10%2010%200%200%201%2096%2024%20V66%20A10%2010%200%200%201%2086%2076%20H42%20L24%2092%20V76%20H14%20A10%2010%200%200%201%204%2066%20V24%20A10%2010%200%200%201%2014%2014%20Z%22%20fill%3D%22%23ff6b4a%22/%3E%3Crect%20x%3D%2217.0%22%20y%3D%2239.0%22%20width%3D%226%22%20height%3D%2212%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2226.0%22%20y%3D%2232.0%22%20width%3D%226%22%20height%3D%2226%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2235.0%22%20y%3D%2237.0%22%20width%3D%226%22%20height%3D%2216%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2233.0%22%20width%3D%2236%22%20height%3D%226%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%221%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2243.0%22%20width%3D%2228%22%20height%3D%226%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%221%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2253.0%22%20width%3D%2218%22%20height%3D%226%22%20rx%3D%223.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%221%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Montserrat';font-weight:300;font-display:swap;src:local('Montserrat-Light'),url('../tipografias/Montserrat-Light.woff') format('woff')}
+@font-face{font-family:'Montserrat';font-weight:400;font-display:swap;src:local('Montserrat-Regular'),url('../tipografias/Montserrat-Regular.woff') format('woff')}
+@font-face{font-family:'Montserrat';font-weight:500;font-display:swap;src:local('Montserrat-Medium'),url('../tipografias/Montserrat-Medium.woff') format('woff')}
+@font-face{font-family:'Montserrat';font-weight:600;font-display:swap;src:local('Montserrat-SemiBold'),url('../tipografias/Montserrat-SemiBold.woff') format('woff')}
+@font-face{font-family:'Montserrat';font-weight:700;font-display:swap;src:local('Montserrat-Bold'),url('../tipografias/Montserrat-Bold.woff') format('woff')}
+@font-face{font-family:'Victor Mono';font-weight:400;font-display:swap;src:local('VictorMono-Regular'),url('../tipografias/VictorMono-Regular.woff') format('woff')}
+@font-face{font-family:'Victor Mono';font-weight:700;font-display:swap;src:local('VictorMono-Bold'),url('../tipografias/VictorMono-Bold.woff') format('woff')}
+  :root {
+    --carbon: #383838; --coral: #ff6b4a; --ouro: #ffd700; --salvia: #a8c5a3;
+    --teal-medio: #5fa8a0; --teal-escuro: #4b726d; --branco: #fff;
+    --gris-claro: #f5f5fa; --gris-texto: #707070; --bg: var(--gris-claro);
+    --card: var(--branco); --border: #e2e4ea; --text: var(--carbon);
+    --text2: var(--gris-texto); --accent: var(--coral); --accent2: var(--teal-medio);
+    --accent-bar: var(--ouro);
+    --vote-yes: #dcecd8; --vote-no: #f8d7d2; --vote-abst: #fdf0c4;
+    --vote-yes-text: #2f5d2a; --vote-no-text: #8a2e1e; --vote-abst-text: #7a5c05;
+  }
+
+  :root {
+    /* Temas (2026-08-22, clasificar_temas_llm.py — 9 categorías pechadas):
+       paleta categórica, unha cor por tema, para etiquetar visualmente o
+       TIPO de punto (independente do estado do voto). */
+    --tema-urbanismo: #e0ddf5;
+    --tema-economia: #dcecd8;
+    --tema-social: #fde3cf;
+    --tema-educacion: #d8ecec;
+    --tema-medioambiente: #d7ecd0;
+    --tema-institucional: #e2e3e5;
+    --tema-mobilidade: #d9e6f7;
+    --tema-agro: #f0e6c8;
+    --tema-outro: #eeeeee;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 400; background: var(--bg); color: var(--text); line-height: 1.7;
+    padding: 2rem 1rem;
+  }
+  .container { max-width: 820px; margin: 0 auto; }
+  header {
+    background: var(--carbon); color: var(--branco); padding: 2.5rem 2rem 2rem;
+    border-radius: 12px; margin-bottom: 2rem; position: relative; overflow: hidden;
+  }
+  header::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--coral), var(--ouro));
+  }
+  header h1 { font-weight: 700; font-size: 1.5rem; margin-bottom: .25rem; }
+  header h2 { font-weight: 400; font-size: 1rem; opacity: .85; }
+  header p { font-weight: 300; opacity: .7; font-size: .8rem; margin-top: .5rem; }
+  .logo-mark { position: absolute; top: 1.2rem; right: 1.5rem; width: 64px; height: 64px; }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem; margin-bottom: 2rem;
+  }
+  .stat-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.25rem; text-align: center;
+  }
+  .stat-card .value { font-size: 1.8rem; font-weight: 700; color: var(--coral); }
+  .stat-card .label { font-size: .75rem; font-weight: 500; color: var(--gris-texto); text-transform: uppercase; letter-spacing: .06em; }
+  .toc { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin-bottom: 2rem; }
+  .toc h3 { font-weight: 600; font-size: 1rem; margin-bottom: .75rem; color: var(--carbon); }
+  .toc a { display: block; padding: .35rem 0; color: var(--teal-escuro); text-decoration: none; font-size: .85rem; border-bottom: 1px solid var(--border); }
+  .toc a:hover { color: var(--coral); }
+
+  .attendance {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.5rem; margin-bottom: 2rem;
+  }
+  .attendance h3 { font-weight: 600; font-size: 1.1rem; margin-bottom: 1rem; color: var(--carbon); }
+  .attendance .group-label { font-weight: 600; font-size: .8rem; color: var(--coral); margin: 1rem 0 .25rem; text-transform: uppercase; letter-spacing: .05em; }
+  .attendance .person { font-size: .85rem; color: var(--text); padding: .1rem 0 .1rem 1rem; }
+  .attendance .group-tag { font-size: .75rem; color: var(--text-muted, #888); }
+  .attendance .quorum-badge { font-size: .72rem; color: #b08d57; font-weight: 600; margin-left: .4rem; }
+
+  .apertura {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.5rem; margin-bottom: 2rem; font-size: .9rem; line-height: 1.8;
+    text-align: justify; color: var(--text);
+  }
+  .apertura p { margin-bottom: .75rem; }
+
+  .point {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 2rem; margin-bottom: 1.5rem;
+  }
+  .point-title { font-weight: 700; font-size: 1.05rem; color: var(--carbon); margin-bottom: 1.25rem; }
+  .point-prose {
+    font-size: .9rem; line-height: 1.8; color: var(--text); font-weight: 400;
+    text-align: justify;
+  }
+  .point-prose p { margin-bottom: .75rem; }
+  .point-prose strong { color: var(--carbon); }
+
+  .cita-literal {
+    background: var(--gris-claro, #f4f4f6); border-left: 3px solid var(--ouro, #b08d57);
+    border-radius: 4px; padding: .75rem 1rem; margin: .75rem 0 1rem;
+    font-size: .85rem; font-style: italic; color: var(--carbon);
+  }
+  /* 2026-09-09: bug real corrixido — "C"/"D" en Python interprétanse
+     coma escape OCTAL ( = carácter de control) + "C"/"D" literais, non
+     coma as comiñas curvas Unicode pretendidas. Usar o carácter directo. */
+  .cita-literal::before { content: "“"; font-weight: 700; margin-right: .15rem; }
+  .cita-literal::after { content: "”"; font-weight: 700; margin-left: .15rem; }
+  .cita-literal-autor { font-size: .75rem; color: var(--gris-texto); text-align: right;
+    margin: -.5rem 0 .75rem; font-style: italic; }
+
+  /* Cabeceira de sección dentro dun punto (2026-09-09, petición explícita
+     do usuario): "Resumo do punto", "Intervencións" — mesmo estilo para
+     que se recoñezan como bloques paralelos dun vistazo. ("Datos
+     significativos" retirado o mesmo día — panel de cifras adoitaba estar
+     descontextualizado; as cifras seguen na prosa de "Resumo do punto".) */
+  .section-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .04em;
+    color: var(--gris-texto); font-weight: 600; margin: .75rem 0 .4rem;
+    border-top: 1px solid var(--border); padding-top: .6rem; }
+  .point > .section-label:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+
+  .intervencions { margin: .75rem 0 1rem; }
+  .intervencion-item { font-size: .82rem; line-height: 1.6; margin-bottom: .5rem; }
+  .intervencion-item .quen { font-weight: 700; color: var(--carbon); }
+  .intervencion-item .grupo-tag { font-weight: 500; color: var(--gris-texto); }
+  .intervencion-item .quenda { font-size: .72rem; color: var(--gris-texto); border: 1px solid var(--border);
+    border-radius: 4px; padding: 0 .35rem; margin-left: .25rem; white-space: nowrap; }
+  .intervencion-item .quenda-min { font-family: 'Victor Mono', monospace; font-size: .72rem; color: var(--teal-medio);
+    margin-left: .25rem; }
+  .detalle { margin: .2rem 0 .1rem; }
+  .detalle summary { cursor: pointer; font-size: .74rem; color: var(--teal-medio); }
+  .detalle ul { margin: .3rem 0 .4rem 1.1rem; padding: 0; }
+  .detalle li { margin-bottom: .2rem; }
+  .abrir-detalle { font: inherit; font-size: .68rem; font-weight: 500; margin-left: .5rem; padding: .05rem .5rem;
+    border: 1px solid var(--border); border-radius: 4px; background: transparent; color: var(--teal-medio); cursor: pointer;
+    text-transform: none; letter-spacing: 0; }
+  @media print { .abrir-detalle, .detalle summary { display: none; } }
+  .partido { display: inline-block; padding: .05rem .45rem; border-radius: 4px; font-size: .72rem; font-weight: 600; letter-spacing: .02em; line-height: 1.5; background: var(--gris-claro); vertical-align: middle; }
+
+  .aviso-fiabilidade {
+    border: 1px solid var(--ouro, #ffd700); border-left: 6px solid var(--ouro, #ffd700);
+    border-radius: 8px; padding: 10px 14px; margin: 14px 0; font-size: .9rem;
+  }
+  .aviso-fiabilidade summary { cursor: pointer; margin-top: .3rem; }
+  .aviso-principal { margin: 0; font-weight: 600; }
+  .subtitulo-ia { margin: .2rem 0 .4rem; font-size: .85rem; letter-spacing: .02em; opacity: .9; }
+  .pe-ia { font-size: .8rem; margin-bottom: .3rem; }
+  .aviso-fiabilidade ul { margin: .4rem 0 .4rem 1.2rem; }
+  .fiabilidade { border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; font-size: .85rem; }
+  .fiabilidade summary { cursor: pointer; font-weight: 600; margin-top: .4rem; }
+  .fiab-titulo { margin: 0; font-weight: 700; }
+  .fiab-cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .6rem; margin: .5rem 0; }
+  .fiab-cifra { border: 1px solid var(--border); border-radius: 8px; padding: .5rem .7rem; }
+  .fiab-valor { font-size: 1.35rem; font-weight: 700; color: var(--coral, #ff6b4a); line-height: 1.2; }
+  .fiab-texto { font-size: .78rem; line-height: 1.4; margin-top: .2rem; }
+  .fiab-avisos { margin: .3rem 0 .2rem 1.1rem; font-size: .82rem; }
+  .fiabilidade .fiab-lead { margin: .3rem 0 .5rem; }
+  .fiabilidade table { width: 100%; border-collapse: collapse; font-size: .8rem; }
+  .fiabilidade td { padding: .3rem .4rem; border-top: 1px solid var(--border); vertical-align: top; }
+  .fiabilidade td:first-child { font-weight: 600; white-space: nowrap; width: 1%; }
+  .fiabilidade a { color: var(--teal-escuro); font-weight: 600; }
+  .nota-incerteza-punto {
+    font-size: .75rem; color: #8a5a00; background: #fdf3e3; border: 1px solid #f0d9a8;
+    border-radius: 6px; padding: .35rem .6rem; margin: .4rem 0; display: inline-block;
+  }
+
+  .quorum-warning {
+    display: inline-block; margin: .4rem 0; padding: .3rem .6rem; border-radius: 4px;
+    background: #fdf3e3; color: #8a5a00; font-size: .75rem; font-weight: 600;
+    border: 1px solid #f0d9a8;
+  }
+
+  .notas-incerteza {
+    background: #fdf3e3; border: 1px solid #f0d9a8; border-radius: 10px;
+    padding: 1.5rem; margin-bottom: 2rem;
+  }
+  .notas-incerteza h3 { font-weight: 600; font-size: 1.05rem; margin-bottom: .75rem; color: #8a5a00; }
+  .notas-incerteza li { font-size: .85rem; line-height: 1.6; color: var(--text); margin-bottom: .5rem; }
+
+  .vote-table { width: 100%; border-collapse: collapse; font-size: .82rem; margin-bottom: .5rem; }
+  .vote-table th, .vote-table td { padding: .4rem .6rem; text-align: center; border: 1px solid var(--border); }
+  .vote-table th { background: var(--gris-claro); font-weight: 600; }
+  .vote-yes { background: var(--vote-yes); color: var(--vote-yes-text); }
+  .vote-no { background: var(--vote-no); color: var(--vote-no-text); }
+  .vote-abst { background: var(--vote-abst); color: var(--vote-abst-text); }
+  .votacion { margin: .6rem 0 .8rem; }
+  .vot-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+  .vot-head .result-badge { font-size: .95rem; padding: .25rem .8rem; }
+  .vot-forma { font-size: .9rem; color: var(--text2); }
+  .vot-marca { font-size: .78rem; background: var(--gris-claro); border: 1px solid var(--border); border-radius: 4px; padding: .1rem .4rem; }
+  .vot-grupos { max-width: 420px; }
+  .vot-grupos td:first-child { font-weight: 600; }
+  .vot-grupos td.vot-grupo { text-align: left; font-weight: 500; font-size: .78rem; color: var(--text2, var(--gris-texto)); }
+  .vot-grupos td.vot-sentido { font-weight: 700; font-size: .9rem; letter-spacing: .01em; }
+  .vot-ausente td { color: var(--gris-texto); font-style: italic; background: var(--branco); }
+  .vot-marcador { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0; }
+  .vot-cifra { min-width: 84px; border-radius: 6px; padding: .35rem .6rem; text-align: center; border: 1px solid var(--border); }
+  .vot-cifra b { display: block; font-size: 1.35rem; line-height: 1.1; }
+  .vot-cifra span { font-size: .72rem; }
+  .vot-cifra.cero { opacity: .45; }
+  .vot-cifra.vot-total { background: var(--branco); color: var(--text); }
+  .vot-sen-cifras { font-size: .78rem; color: var(--gris-texto); margin: .4rem 0; }
+  .vot-video { margin-top: .45rem; font-size: .82rem; }
+  .vot-video a { color: var(--teal-escuro); font-weight: 600; }
+  .vote-split { background: var(--gris-claro); font-style: italic; }
+  .vote-unknown { color: var(--gris-texto); font-style: italic; }
+  .vote-total td { font-weight: 600; text-align: center; }
+  .vote-cita { font-size: .75rem; color: var(--gris-texto); font-style: italic; margin: -.2rem 0 .4rem; }
+  .result-badge { display: inline-block; padding: .15rem .6rem; border-radius: 4px; font-weight: 600; font-size: .8rem; }
+  .result-approved { background: var(--vote-yes); color: var(--vote-yes-text); }
+  .result-rejected { background: var(--vote-no); color: var(--vote-no-text); }
+  .result-info { background: #e2e3e5; color: #383d41; }
+  .confianza-media { background: var(--vote-abst); color: var(--vote-abst-text);
+    display: inline-block; padding: .15rem .6rem; border-radius: 4px;
+    font-weight: 600; font-size: .75rem; margin-left: .4rem; }
+  .confianza-baixa { background: var(--vote-no); color: var(--vote-no-text);
+    display: inline-block; padding: .15rem .6rem; border-radius: 4px;
+    font-weight: 600; font-size: .75rem; margin-left: .4rem; }
+
+  .tema-badge { display: inline-block; padding: .15rem .6rem; border-radius: 4px;
+    font-weight: 600; font-size: .72rem; text-transform: uppercase; letter-spacing: .03em;
+    color: var(--carbon); margin-left: .5rem; vertical-align: middle; }
+  .eixos { display: flex; flex-wrap: wrap; gap: .4rem; margin: .45rem 0 .7rem; }
+  .eixo { display: inline-flex; flex-direction: column; border: 1px solid var(--border); border-radius: 6px;
+    padding: .25rem .6rem; font-size: .8rem; font-weight: 500; color: var(--text); line-height: 1.35; }
+  .eixo small { font-size: .62rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gris-texto);
+    font-weight: 600; }
+  .eixo.instrumento { border-style: dashed; }
+  .eixo.tema { border-color: transparent; color: var(--carbon); }
+  .eixo.tema small { color: var(--carbon); opacity: .7; }
+  .tema-urbanismo-obra { background: var(--tema-urbanismo); }
+  .tema-economia-facenda { background: var(--tema-economia); }
+  .tema-social-servizos { background: var(--tema-social); }
+  .tema-educacion-cultura { background: var(--tema-educacion); }
+  .tema-medioambiente { background: var(--tema-medioambiente); }
+  .tema-institucional-politico { background: var(--tema-institucional); }
+  .tema-mobilidade-transporte { background: var(--tema-mobilidade); }
+  .tema-agro-rural { background: var(--tema-agro); }
+  .tema-outro { background: var(--tema-outro); }
+
+  .punto-speakers { width: 100%; border-collapse: collapse; font-size: .78rem; margin: .75rem 0 1rem; }
+  .punto-speakers th, .punto-speakers td { padding: .3rem .5rem; text-align: left; border-bottom: 1px solid var(--border); }
+  .punto-speakers th { color: var(--gris-texto); font-weight: 600; text-transform: uppercase; font-size: .68rem; letter-spacing: .04em; }
+
+  .youtube-ref { font-size: .78rem; color: var(--gris-texto); margin: .35rem 0 1rem; }
+  .youtube-ref a { color: var(--teal-escuro); font-weight: 600; text-decoration: none; }
+  .youtube-ref a:hover { text-decoration: underline; }
+
+  .rogos-section {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 2rem; margin-bottom: 2rem;
+  }
+  .rogos-section h3 { font-weight: 600; font-size: 1.1rem; margin-bottom: 1rem; color: var(--carbon); }
+  .rogos-prose { font-size: .9rem; line-height: 1.8; color: var(--text); white-space: pre-line; }
+  .rp-item { margin: 0 0 1rem; }
+  .rp-q, .rp-a { font-size: .9rem; line-height: 1.55; padding: .55rem .8rem; border-radius: 6px; }
+  .rp-q p, .rp-a p { margin: .15rem 0; }
+  .rp-q { background: #fff6e0; border-left: 4px solid var(--ouro); }
+  .rp-q.rp-rogo { background: #fdeee9; border-left-color: var(--coral); }
+  .rp-a { margin: .3rem 0 0 1.6rem; background: #e9f3f1; border-left: 4px solid var(--teal-medio); }
+  .rp-a.rp-sen { background: var(--branco); border-left-color: var(--border); color: var(--gris-texto); font-style: italic; font-size: .82rem; }
+  .rp-tag { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-bottom: .15rem; color: var(--carbon); opacity: .75; }
+
+  .closing {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 2rem; margin-bottom: 2rem; font-size: .9rem; line-height: 1.8;
+    text-align: justify; font-style: italic; color: var(--text2);
+  }
+  .closing .signatures {
+    margin-top: 2rem; font-style: normal; font-weight: 600; color: var(--text);
+    text-align: right;
+  }
+
+  .speakers-section {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.5rem; margin-bottom: 2rem;
+  }
+  .speakers-section h3 { font-weight: 600; font-size: 1rem; margin-bottom: 1rem; color: var(--carbon); }
+  .speaker-row { display: flex; align-items: center; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  .speaker-row:last-child { border-bottom: none; }
+  .speaker-name { flex: 1.5; font-weight: 500; font-size: .8rem; color: var(--carbon); }
+  .speaker-bar-wrap { flex: 2; height: .85rem; background: #e9ecf0; border-radius: 4px; overflow: hidden; margin: 0 1rem; }
+  .speaker-bar { height: 100%; background: var(--teal-medio); border-radius: 4px; }
+  .speaker-stats { flex: 1; text-align: right; font-size: .7rem; color: var(--gris-texto); font-weight: 300; }
+
+  footer { text-align: center; font-size: .75rem; color: var(--gris-texto); margin-top: 3rem; padding: 1rem; border-top: 1px solid var(--border); font-weight: 300; }
+
+  @media (max-width: 600px) {
+    body { padding: .5rem; }
+    header { padding: 1.5rem 1rem 1rem; }
+    .point { padding: 1rem; }
+    .logo-mark { top: .75rem; right: .75rem; width: 36px; height: 36px; }
+  }
+
+
+</style>
+<style>
+.avisar-btn{background:none;border:1px solid var(--border);border-radius:999px;color:var(--text);font:inherit;font-size:.8rem;padding:.35rem .9rem;margin:.5rem 0;cursor:pointer}
+.avisar-btn:hover,.avisar-btn:focus-visible{border-color:var(--accent);outline:none}
+.avisar{border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:1rem;margin:.5rem 0 1rem}
+.avisar label{display:block;font-weight:600;margin-bottom:.4rem}
+.avisar textarea{width:100%;box-sizing:border-box;min-height:5.5rem;font:inherit;font-size:1rem;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:.6rem}
+.avisar small{display:block;color:var(--text2);margin:.4rem 0 .7rem}
+.avisar .enviar{background:#ff6b4a;color:#1d1d1d;font:inherit;font-weight:700;border:0;border-radius:6px;padding:.55rem 1.3rem;cursor:pointer}
+.avisar .enviar:disabled{opacity:.6}
+.avisar .estado{margin:.6rem 0 0}
+@media print{.avisar,.avisar-btn{display:none}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <svg class="logo-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lalín en Pleno"><path d="M14 14 H86 A10 10 0 0 1 96 24 V66 A10 10 0 0 1 86 76 H42 L24 92 V76 H14 A10 10 0 0 1 4 66 V24 A10 10 0 0 1 14 14 Z" fill="#ff6b4a"/><rect x="17.0" y="39.0" width="6" height="12" rx="3.0" fill="#ffffff"/><rect x="26.0" y="32.0" width="6" height="26" rx="3.0" fill="#ffffff"/><rect x="35.0" y="37.0" width="6" height="16" rx="3.0" fill="#ffffff"/><rect x="48" y="33.0" width="36" height="6" rx="3.0" fill="#ffffff" opacity="1"/><rect x="48" y="43.0" width="28" height="6" rx="3.0" fill="#ffffff" opacity="1"/><rect x="48" y="53.0" width="18" height="6" rx="3.0" fill="#ffffff" opacity="1"/></svg>
+  <h1>Pleno ordinario do 27 de outubro de 2023</h1>
+  <p class="subtitulo-ia"><b>Lalín en Pleno</b> &middot; documento non oficial elaborado con intelixencia artificial</p>
+  <p>13 puntos &middot; 14 intervintes &middot; 3h 20m 28s</p>
+</header>
+<div class="aviso-fiabilidade"><p class="aviso-principal">Documento non oficial. Este texto foi elaborado con intelixencia artificial a partir da gravación pública do pleno, cunha revisión humana parcial. Non é a acta do Concello de Lalín nin ten validez legal. Comproba calquera dato no vídeo: cada punto leva a ligazón ao minuto exacto.</p><details><summary>Como se fixo</summary><p>Como se fixo: un programa transcribe o audio, varios modelos de IA resumen o pleno por separado, regras automáticas comproban o que se pode comprobar e unha persoa revisa case todos os casos nos que os modelos non coinciden.</p><ul><li>Nomes dos concelleiros: nome oficial das candidaturas publicadas no BOP.</li><li>Asistencia e saídas: recóllense as que se din en voz alta; pode faltar unha chegada que ninguén anuncia.</li></ul><p>Como comprobamos estas actas: ligazón ao comezo de cada acta.</p><p>Se atopas un erro, usa o botón «Avisar dun erro» de cada punto.</p></details></div>
+<div class="fiabilidade"><p class="fiab-lead">Pode haber erros. <a href="fiabilidade_lalin_en_pleno.html">Como comprobamos estas actas e canto se pode confiar nelas</a>.</p></div>
+
+<div class="stats-grid">
+  <div class="stat-card"><div class="value">13</div><div class="label">Puntos</div></div>
+  <div class="stat-card"><div class="value">14</div><div class="label">Falantes</div></div>
+  <div class="stat-card"><div class="value">3h 20m 28s</div><div class="label">Duración</div></div>
+</div>
+
+<div class="toc">
+  <h3>Índice da orde do día</h3>
+  <a href="#punto1">1.- Aprobación da acta da sesión ordinaria do 29 de setembro de 2023</a>
+  <a href="#punto2">2.- Decretos da Alcaldía. Dación de conta</a>
+  <a href="#punto3">3.- Aprobación da Conta Xeral do exercicio 2022</a>
+  <a href="#punto4">4.- Aprobación de ordenanzas fiscais e prezos públicos para o 2024</a>
+  <a href="#punto5">5.- Recoñecemento extraxudicial de créditos</a>
+  <a href="#punto6">6.- Modificación de crédito. Suplemento de crédito número 7</a>
+  <a href="#punto7">7.- Modificación de crédito. Suplemento de crédito número 8</a>
+  <a href="#punto8">8.- Aprobación definitiva do Regulamento de protección de Lalín</a>
+  <a href="#punto9">9.- Modificación do regulamento de intervencións plenarias</a>
+  <a href="#punto10">10.- Moción do grupo de goberno sobre a axilización de pagos de fondos europeos (EDUSI e IDAE)</a>
+  <a href="#punto11">11.- Moción de Compromiso por Galicia para unha tarxeta dixital de acceso ao Lalín Arena</a>
+  <a href="#punto12">12.- Moción do PSOE para a mellora e acondicionamento da Rúa P</a>
+  <a href="#punto13">13.- Moción do BNG para instar á Xunta a ampliar o horario da escola infantil do polígono Lalín 2000</a>
+  <a href="#rogos">Rogos e preguntas</a>
+</div>
+<div class="attendance">
+  <h3>Asistentes</h3>
+  <div class="group-label">Alcalde-Presidente</div>
+  <div class="person">D. José Crespo Iglesias <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quorum-badge">⚠ saída ás 2:20:36</span></div>
+  <div class="group-label">Concelleiros</div>
+  <div class="person">D. Pablo Areán González <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">D. José Cuñarro Torres <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">D. Avelino Souto Rozados <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">D. Marcos Mariño García <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">D. Rafael Luis Cuiña Aparicio <span class="partido" style="background:#329C3E;color:#000000">CxG</span></div>
+  <div class="person">D. Miguel Ángel Medela Dobarro <span class="partido" style="background:#329C3E;color:#000000">CxG</span></div>
+  <div class="person">D. Ángel Álvarez García <span class="partido" style="background:#F31912;color:#000000">PSOE</span></div>
+  <div class="person">D. Mario López González <span class="partido" style="background:#F31912;color:#000000">PSOE</span></div>
+  <div class="person">D. Francisco Xavier Vilariño Taboada <span class="partido" style="background:#76B2E1;color:#000000">BNG</span></div>
+  <div class="person">Dª. Begoña Blanco Blanco <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. María del Carmen Fernández Lamela <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. María Paz Pérez Asorey <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. María Carmen Canda Larroy <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. Raquel Lorenzo Fernández <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. Beatriz Canda Rodríguez <span class="partido" style="background:#0BB2FF;color:#000000">PP</span></div>
+  <div class="person">Dª. Teresa Varela Fisteus <span class="partido" style="background:#329C3E;color:#000000">CxG</span></div>
+  <div class="person">Dª. Alba Forno Crespo <span class="partido" style="background:#F31912;color:#000000">PSOE</span></div>
+  <div class="person">Dª. Iria Fernández González <span class="partido" style="background:#329C3E;color:#000000">CxG</span></div>
+  <div class="person">Dª. Ariadna Fernández González <span class="partido" style="background:#76B2E1;color:#000000">BNG</span></div>
+  <div class="group-label">Secretario Xeral</div>
+  <div class="person">D. César López Arribas</div>
+  <div class="group-label">Interventora</div>
+  <div class="person">Dª. Susana Souto López</div>
+</div>
+
+<div class="apertura">
+    <p>Na data indicada reuniuse en sesión ordinaria o Pleno do Concello, baixo a Presidencia do Alcalde, D. José Crespo Iglesias, coa asistencia dos membros que a continuación se relacionan. Non asiste Dª. Noelia Seijas Otero.</p>
+</div>
+
+<div class="point" id="punto1">
+  <div class="point-title">
+    1.- Aprobación da acta da sesión ordinaria do 29 de setembro de 2023
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">0:14:50 — 0:14:50</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Acta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-institucional-politico"><small>Tema</small>Institucional/Organizativo</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=890s" target="_blank" rel="noopener">Ver este punto en YouTube (0:14:50)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>O Alcalde-Presidente preguntou aos asistentes se tiñan algunha observación que facer ao borrador da acta da sesión ordinaria anterior, do 29 de setembro de 2023. Non se produciu ningunha intervención.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por unanimidade</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-yes'>A favor</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=890s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 0:14:50</a></div></div>
+  
+  
+  
+  
+</div>
+
+<div class="point" id="punto2">
+  <div class="point-title">
+    2.- Decretos da Alcaldía. Dación de conta
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">0:14:50 — 0:15:14</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Dación de conta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-institucional-politico"><small>Tema</small>Institucional/Organizativo</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=890s" target="_blank" rel="noopener">Ver este punto en YouTube (0:14:50)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>O Sr. Secretario Xeral deu conta da relación de decretos ditados pola Alcaldía desde a data da anterior convocatoria ata o martes anterior, do número 817 ao 903. O Concello Pleno quedou enterado.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">D. César López Arribas</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=890s" target="_blank" rel="noopener">0:14:50</a>: Deu conta dos decretos ditados desde a anterior convocatoria ata o número 903.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-info">Resultado non consta</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr class='vot-ausente'><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td title='O grupo non ten concelleiros presentes neste punto (por exemplo, aínda non tomaran posesión)'>Sen concelleiros neste punto</td></tr><tr class='vot-ausente'><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td title='O grupo non ten concelleiros presentes neste punto (por exemplo, aínda non tomaran posesión)'>Sen concelleiros neste punto</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-unknown'>Non consta</td></tr><tr class='vot-ausente'><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td title='O grupo non ten concelleiros presentes neste punto (por exemplo, aínda non tomaran posesión)'>Sen concelleiros neste punto</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=906s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 0:15:06</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Secretaría municipal</td><td>—</td><td>0:20</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto3">
+  <div class="point-title">
+    3.- Aprobación da Conta Xeral do exercicio 2022
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">0:15:14 — 0:46:52</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=914s" target="_blank" rel="noopener">Ver este punto en YouTube (0:15:14)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>O Concelleiro de Facenda, D. Avelino Souto, presentou a Conta Xeral do exercicio 2022, que reflicte un orzamento inicial récord de 29.870.001 euros liquidado nun exercicio histórico de 47.599.225 euros. Destacou o investimento en infraestruturas e servizos sen precedentes e citou o informe da Interventora para situar a débeda viva consolidada en 3.150.802 euros a 31 de decembro.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=931s" target="_blank" rel="noopener">0:15:31</a>: Defendeu a Conta Xeral como un reflexo dun ano inversor récord, cun orzamento que pasou de 29,871 millóns a 47.599.225 euros. Citou o informe da Interventora para situar a débeda viva en 3,15 millóns de euros.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=1136s" target="_blank" rel="noopener">0:18:56</a>: Criticou a xestión do goberno citando caídas nos índices de liquidez e solvencia, un desaforro de 4,6 millóns e alertou sobre unha débeda real de 12 millóns. Solicitou a intervención da Interventora para aclarar a débeda.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=1452s" target="_blank" rel="noopener">0:24:12</a>: Anunciou o voto en contra polo deterioro da saúde financeira, xestión á marxe dos procedementos legais e subida de impostos. Criticou o gasto 'a dedo' e o endebedamento.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Teresa Varela Fisteus</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=1613s" target="_blank" rel="noopener">0:26:53</a>: Reprobou o incumprimento do prazo e extrapolou o informe da Interventora sobre desaforro, redución de efectivo en 7,8 millóns e gastos correntes pagados con créditos, instando a tomar medidas correctivas.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=1827s" target="_blank" rel="noopener">0:30:27</a>: Respondeu que a oposición omite partes do informe que falan de tesourería saneada. Argumentou que a débeda é de 3,15 millóns e que a regra de gasto está suspendida. Xustificou o endebedamento por débedas doutras administracións que suman 7 millóns.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2016s" target="_blank" rel="noopener">0:33:36</a>: Acusou o goberno de mentir sobre a débeda e de facer un uso perverso das arcas municipais con fins electorais. Calificou a xestión como despilfarro histórico.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2193s" target="_blank" rel="noopener">0:36:33</a>: Insistiu en que o informe da Interventora mostra a deterioración da liquidez e solvencia e que a maioría absoluta non lexitima unha mala xestión.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Teresa Varela Fisteus</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2297s" target="_blank" rel="noopener">0:38:17</a>: Recriminou ao PP usar a política do ventilador e defendeu que a Interventora advirte da necesidade dun PEF. Comparou a situación cunha economía doméstica insostible.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2421s" target="_blank" rel="noopener">0:40:21</a>: Retou ao BNG a demostrar que a Interventora fala de 12 millóns de débeda na Conta Xeral e defendeu a capacidade do goberno para adaptarse ás regras fiscais.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">por alusións</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2523s" target="_blank" rel="noopener">0:42:03</a>: Pediu aclarar se unha póliza é débeda ou non, ante a afirmación do goberno.</div>
+  <div class="intervencion-item"><span class="quen">D. José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">peche</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2548s" target="_blank" rel="noopener">0:42:28</a>: Defendeu o maior orzamento da historia e os investimentos realizados en alcantarillados, pistas e centros sociais, non paxaradas. Reiterou que a débeda a 31 de decembro é de 3.150.802,17 euros e que as débedas con outras administracións superan os 7 millóns.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-no'>En contra</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=2960s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 0:49:20</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Francisco Xavier Vilariño Taboada</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>8:16</td></tr><tr><td>Avelino Souto Rozados</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>7:48</td></tr><tr><td>Teresa Varela Fisteus</td><td><span class="partido" style="background:#329C3E;color:#000000">CxG</span></td><td>5:04</td></tr><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>4:51</td></tr><tr><td>Alba Forno Crespo</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>4:11</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto4">
+  <div class="point-title">
+    4.- Aprobación de ordenanzas fiscais e prezos públicos para o 2024
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">0:50:26 — 1:48:45</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo instrumento"><small>Instrumento</small>Tributo / prezo</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=3026s" target="_blank" rel="noopener">Ver este punto en YouTube (0:50:26)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>O Concelleiro de Facenda, D. Avelino Souto, expuxo a reestruturación de tributos para o ano 2024, que supón a recuperación do ICIO e da taxa de terrazas, a modificación do coeficiente do IBI urbano do 0,4 ao 0,5, e a actualización das plusvalías e taxas de urbanismo. Tamén se crean taxas ás enerxéticas e se incrementa a dos bancos. Argumentouse a necesidade de actualizar os ingresos pola suba xeral dos custos dos servizos, como o incremento do 15,7% do SAF e do 55% no mantemento de vías, destacando que o IPC subiu un 17,2% en dous anos.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=3026s" target="_blank" rel="noopener">0:50:26</a>: Contextualizou a medida na pospandemia e a suba de custos. A actualización busca manter servizos de calidade e Lalín seguirá con impostos baixos en comparación con concellos da mesma categoría. O IBI de rústica e o de vehículos non se modifican.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=3448s" target="_blank" rel="noopener">0:57:28</a>: Calificou a suba do 25% do IBI como un 'atraco' e unha 'estafa' por non anunciarse en campaña electoral, facéndoo no peor momento de crise. Lembrou que o PP votou en contra de subir a taxa aos bancos no pasado.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=3947s" target="_blank" rel="noopener">1:05:47</a>: Criticou a suba de impostos sen precedentes, cun aumento do 25% no IBI, e a recuperación de plusvalías e ICIO, contradicindo o discurso pasado do PP. Vinculou a necesidade de recadar con soldos e gastos municipais.</div>
+  <div class="intervencion-item"><span class="quen">D. Rafael Luis Cuiña Aparicio</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=4388s" target="_blank" rel="noopener">1:13:08</a>: Sinalou que o PP puido advertilo en campaña. Recoñeceu a situación económica difícil pola inflación, hipotecas e pobreza enerxética, e pediu pisar a rúa. Votarán en contra por respecto aos seus votantes.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=4868s" target="_blank" rel="noopener">1:21:08</a>: Defendeu que a suba media no IBI urbano residencial é de 35 euros anuais (menos de 3 euros/mes) e situou Lalín nos máis baixos de Galicia para a súa categoría. Acusou á oposición de populismo e de ignorar a suspensión da regra de gasto.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=5174s" target="_blank" rel="noopener">1:26:14</a>: Denunciou que a media de suba do IBI falsea a realidade pola sobrevaloración da ponencia de 2004, co impacto real será maior. Anunciou que recorrerá o acordo.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=5478s" target="_blank" rel="noopener">1:31:18</a>: Insistiu en que o goberno presenta a medida con tristeza pero non fixo publicidade nas redes, a diferenza de cando baixou impostos. Retou a comparar soldos con outros concellos.</div>
+  <div class="intervencion-item"><span class="quen">D. Rafael Luis Cuiña Aparicio</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=5771s" target="_blank" rel="noopener">1:36:11</a>: Usou un refrán para pedir que non se queixen e apelou á difícil situación das familias. Criticou que o PP predique baixada de impostos e os suba, mentres outros concellos do mesmo partido non o fan.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6038s" target="_blank" rel="noopener">1:40:38</a>: Recoñeceu que faría o mesmo papel se fose oposición, pero defendeu a medida polo incremento de custos nos servizos municipais.</div>
+  <div class="intervencion-item"><span class="quen">D. José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">peche</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6215s" target="_blank" rel="noopener">1:43:35</a>: Rematou dicindo que ningún goberno anuncia subidas de impostos en campaña, pero é necesario para manter a calidade dos servizos ante a suba xeral de prezos. Reivindicou os soldos do equipo de goberno como xustos polo traballo que realizan.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-no'>En contra</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-no'>En contra</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-no'>En contra</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6525s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:48:45</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Avelino Souto Rozados</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>14:16</td></tr><tr><td>Francisco Xavier Vilariño Taboada</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>12:46</td></tr><tr><td>Alba Forno Crespo</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>11:55</td></tr><tr><td>Rafael Luis Cuiña Aparicio</td><td><span class="partido" style="background:#329C3E;color:#000000">CxG</span></td><td>11:33</td></tr><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>5:03</td></tr><tr><td>Mario López González</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>0:05</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto5">
+  <div class="point-title">
+    5.- Recoñecemento extraxudicial de créditos
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:48:45 — 1:49:50</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo instrumento"><small>Instrumento</small>Orzamento / crédito</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6525s" target="_blank" rel="noopener">Ver este punto en YouTube (1:48:45)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>O Pleno coñeceu e votou a proposta de recoñecemento extraxudicial de créditos. A referencia completa do expediente non se detallou na sesión, pasando directamente á votación.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-no'>En contra</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6590s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:49:50</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>0:23</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto6">
+  <div class="point-title">
+    6.- Modificación de crédito. Suplemento de crédito número 7
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:49:50 — 1:50:50</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo instrumento"><small>Instrumento</small>Orzamento / crédito</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6590s" target="_blank" rel="noopener">Ver este punto en YouTube (1:49:50)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Someteuse a votación a modificación de crédito mediante suplemento, identificada co número 7.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-no'>En contra</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6650s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:50:50</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>0:37</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto7">
+  <div class="point-title">
+    7.- Modificación de crédito. Suplemento de crédito número 8
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:51:57 — 1:51:57</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo instrumento"><small>Instrumento</small>Orzamento / crédito</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6717s" target="_blank" rel="noopener">Ver este punto en YouTube (1:51:57)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Someteuse a votación outra modificación de crédito, mediante suplemento, identificada como a número 8.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-split'>Dividido</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6717s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:51:57</a></div></div>
+  
+  
+  
+  
+</div>
+
+<div class="point" id="punto8">
+  <div class="point-title">
+    8.- Aprobación definitiva do Regulamento de protección de Lalín
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:52:00 — 1:52:30</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-institucional-politico"><small>Tema</small>Institucional/Organizativo</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6720s" target="_blank" rel="noopener">Ver este punto en YouTube (1:52:00)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Someteuse a votación a aprobación definitiva do Regulamento de protección de Lalín.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-abst'>Abstención</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6750s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:52:30</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>0:25</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto9">
+  <div class="point-title">
+    9.- Modificación do regulamento de intervencións plenarias
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:52:30 — 1:52:30</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Proposta</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-institucional-politico"><small>Tema</small>Institucional/Organizativo</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6750s" target="_blank" rel="noopener">Ver este punto en YouTube (1:52:30)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Someteuse a votación a modificación do regulamento que regula as intervencións nas sesións plenarias.</p>
+  </div>
+  
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por unanimidade</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-yes'>A favor</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6790s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 1:53:10</a></div></div>
+  
+  
+  
+  
+</div>
+
+<div class="point" id="punto10">
+  <div class="point-title">
+    10.- Moción do grupo de goberno sobre a axilización de pagos de fondos europeos (EDUSI e IDAE)
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">1:53:57 — 2:13:08</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Moción</span><span class="eixo "><small>Función</small>Petición a outra administración</span><span class="eixo tema tema-economia-facenda"><small>Tema</small>Economía/Facenda/Patrimonio</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6837s" target="_blank" rel="noopener">Ver este punto en YouTube (1:53:57)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Moción do Grupo Municipal Popular para instar ao Goberno do Estado a axilizar a tramitación e o pago das solicitudes de reembolso de proxectos con fondos europeos, como a EDUSI e o IDAE. O portavoz expuxo que a débeda do Estado co Concello ascenderá a preto de 7 millóns de euros e que os pagos tardan ata 18 meses.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=6837s" target="_blank" rel="noopener">1:53:57</a>: Explicou que os atrasos nos pagamentos de fondos EDUSI e IDAE, con tempos de 14 a 18 meses, obrigan ao Concello a adiantar ata 7 millóns de euros, o que supón unha hipoteca para a entidade local. Pediu ao Estado que axilice ou adiante os fondos.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Ariadna Fernández González</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=7116s" target="_blank" rel="noopener">1:58:36</a>: Criticou que o PP presente mocións constantemente contra o goberno central e desviou a atención a proxectos locais con prazos incumpridos. Pediu unha moción instando á Xunta a definir os prazos do CIS.</div>
+  <div class="intervencion-item"><span class="quen">D. Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=7299s" target="_blank" rel="noopener">2:01:39</a>: Sinalou que a axilización burocrática é desexable en todas as administracións, incluído o Concello coas axudas de inicio de curso. Defendeu a complexidade dos fondos europeos e as cuantiosas inversións do Goberno de España en Lalín.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=7555s" target="_blank" rel="noopener">2:05:55</a>: Respondeu que o BNG usou un 'ventilador' e recordou que 'Gran Praza' foi un plebiscito gañado. Ao PSOE, reprochou a súa baixa execución do DUSI (3%) e que o goberno do Estado 'afoga' aos concellos con estes atrasos.</div>
+  <div class="intervencion-item"><span class="quen">D. José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">peche</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=7732s" target="_blank" rel="noopener">2:08:52</a>: Defendeu a moción acusando ao Goberno central de 'nefasta xestión', citando que non se sabe como se distribuirán os 194.000 millóns de euros do novo período e poñendo como exemplo o 'regalo envelenado' dos prazos da praza de abastos.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-abst'>Abstención</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-abst'>Abstención</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=7988s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 2:13:08</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Avelino Souto Rozados</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>7:15</td></tr><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>4:08</td></tr><tr><td>Ángel Álvarez García</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>3:38</td></tr><tr><td>Ariadna Fernández González</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>2:40</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto11">
+  <div class="point-title">
+    11.- Moción de Compromiso por Galicia para unha tarxeta dixital de acceso ao Lalín Arena
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">2:13:42 — 2:20:36</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Moción</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-educacion-cultura"><small>Tema</small>Educación/Cultura/Deporte</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8022s" target="_blank" rel="noopener">Ver este punto en YouTube (2:13:42)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Moción do Grupo Municipal de Compromiso por Galicia que propón que o Concello facilite unha tarxeta dixital aos abonados do Lalín Arena para acceder a instalacións como pistas de pádel, tenis ou ximnasio fóra do horario con persoal. A concelleira de Novas Tecnoloxías explicou que a App 'Lalín Infinito' xa está en desenvolvemento para esta función.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">D. Miguel Ángel Medela Dobarro</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8022s" target="_blank" rel="noopener">2:13:42</a>: Presentou a moción, recollendo unha demanda de usuarios do Lalín Arena para ampliar o acceso ás instalacións mediante tecnoloxía, sen necesidade de persoal, e mellorar o servizo.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Ariadna Fernández González</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8150s" target="_blank" rel="noopener">2:15:50</a>: Mostrou o seu apoio a calquera moción positiva e beneficiosa para os veciños, sempre que cumpra a legalidade.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8187s" target="_blank" rel="noopener">2:16:27</a>: Apoiou a moción, pero sinalou a necesidade de monitores nas salas e de solucionar as listas de espera para a natación dos cativos.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Raquel Lorenzo Fernández</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8254s" target="_blank" rel="noopener">2:17:34</a>: Detallou que a App 'Lalín Infinito' xa conta cun sistema de identidade dixital que descarta a tarxeta física, e anunciou o voto favorable porque o proxecto xa está en marcha e se ampliará ás pistas e ao ximnasio.</div>
+  <div class="intervencion-item"><span class="quen">D. Miguel Ángel Medela Dobarro</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8400s" target="_blank" rel="noopener">2:20:00</a>: Agradeceu o apoio de todos os grupos e deuse por satisfeito con que o servizo se preste a través da aplicación móbil.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-approved">Aprobado</span><span class=vot-forma>por unanimidade</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-yes'>A favor</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8436s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 2:20:36</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Raquel Lorenzo Fernández</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>2:15</td></tr><tr><td>Miguel Medela Dobarro</td><td><span class="partido" style="background:#329C3E;color:#000000">CxG</span></td><td>2:01</td></tr><tr><td>Alba Forno Crespo</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>0:59</td></tr><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>0:25</td></tr><tr><td>Ariadna Fernández González</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>0:21</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto12">
+  <div class="point-title">
+    12.- Moción do PSOE para a mellora e acondicionamento da Rúa P
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">2:21:11 — 2:43:00</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Moción</span><span class="eixo "><small>Función</small>Competencia municipal</span><span class="eixo tema tema-urbanismo-obra"><small>Tema</small>Urbanismo/Obras/Infraestruturas</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8471s" target="_blank" rel="noopener">Ver este punto en YouTube (2:21:11)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Moción do Grupo Municipal Socialista para solicitar ao goberno local que acometa a mellora e acondicionamento da Rúa P, atendendo as demandas da súa veciñanza sobre o mal estado do firme, a falta de iluminación, a acumulación de auga, a maleza en leiras lindeiras e os problemas de estacionamento que impiden o acceso aos garaxes. Propúxose a conversión da rúa en peonil con acceso restrinxido a residentes.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8471s" target="_blank" rel="noopener">2:21:11</a>: Detallou as queixas veciñais sobre baches, parches e falta de mantemento, criticando o abandono do centro. Denunciou a accesibilidade nula, as silvas e a falta de solución aos atoamentos de garaxes por aparcamento indebido.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Ariadna Fernández González</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8695s" target="_blank" rel="noopener">2:24:55</a>: Amosou o seu apoio e vinculou a situación de abandono da Rúa P co estado doutras zonas do rural. Criticou que o PP prometa arranxos en campaña que despois esquece.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Iria Fernández González</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8903s" target="_blank" rel="noopener">2:28:23</a>: Secundou a moción, destacando o problema dos garaxes, a auga acumulada e a falta de accesibilidade. Apoiou a proposta de peonalización para gañar seguridade.</div>
+  <div class="intervencion-item"><span class="quen">D. Pablo Areán González</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=8987s" target="_blank" rel="noopener">2:29:47</a>: Anunciou o voto en contra e presentou o proxecto de 'Améndoa Central' para a humanización do centro, no que se inclúe a Rúa P e no que xa levan traballando máis dun ano. Asegurou que se actuará sen fixar data.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Alba Forno Crespo</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=9357s" target="_blank" rel="noopener">2:35:57</a>: Negou que o PSOE formase parte do goberno e acusou ao PP de ter abandonada a rúa durante décadas, de non responder ás demandas veciñais e de traer infografías en lugar de solucións.</div>
+  <div class="intervencion-item"><span class="quen">D. José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">peche</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=9543s" target="_blank" rel="noopener">2:39:03</a>: Defendeu a xestión do seu goberno e acusou ao PSOE de non facer nada nos seus catro anos de goberno. Enmarcou a Rúa P na futura 'Améndoa Central' e prometeu actuar nela sen fixar un calendario concreto.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-rejected">Rexeitado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-no'>En contra</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-yes'>A favor</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=9780s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 2:43:00</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>Alba Forno Crespo</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>6:36</td></tr><tr><td>Pablo Areán González</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>5:35</td></tr><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>3:56</td></tr><tr><td>Ariadna Fernández González</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>2:55</td></tr><tr><td>Iria Fernández González</td><td><span class="partido" style="background:#329C3E;color:#000000">CxG</span></td><td>1:08</td></tr></tbody></table>
+</div>
+
+<div class="point" id="punto13">
+  <div class="point-title">
+    13.- Moción do BNG para instar á Xunta a ampliar o horario da escola infantil do polígono Lalín 2000
+    <span style="font-weight:300;font-size:.75rem;color:var(--gris-texto);margin-left:.5rem">2:43:13 — 3:06:45</span>
+  </div>
+  <div class="eixos"><span class="eixo "><small>Tipo</small>Moción</span><span class="eixo "><small>Función</small>Petición a outra administración</span><span class="eixo tema tema-educacion-cultura"><small>Tema</small>Educación/Cultura/Deporte</span></div>
+  <div class="youtube-ref">Referencia en vídeo: <a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=9793s" target="_blank" rel="noopener">Ver este punto en YouTube (2:43:13)</a></div>
+  <h4 class="section-label">Resumo do punto</h4>
+  <div class="point-prose">
+    <p>Moción do Grupo Municipal do BNG para instar a Xunta de Galicia a ampliar o horario da escola infantil do polígono Lalín 2000, de 8:00 a 19:30 horas, co fin de adaptalo ás xornadas laborais das empresas do polígono e facilitar a conciliación. O goberno informou de que o horario actual (ata as 17:30) débese a que só unha familia solicitou esta ampliación.</p>
+  </div>
+  <h4 class="section-label">Intervencións</h4>
+<div class="intervencions">
+  <div class="intervencion-item"><span class="quen">Dª. Ariadna Fernández González</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">presentación</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=9793s" target="_blank" rel="noopener">2:43:13</a>: Defendeu a necesidade de conciliación e fixar poboación, adaptando o horario da gardería aos horarios laborais das numerosas empresas do polígono. Criticou que o goberno non use os seus contactos para solucionalo.</div>
+  <div class="intervencion-item"><span class="quen">D. Mario López González</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=10150s" target="_blank" rel="noopener">2:49:10</a>: Amosou o seu total apoio á moción, cualificando o horario de insuficiente e denunciando que obriga a moitas familias a recorrer ao ensino privado. Leu a queixa dun veciño.</div>
+  <div class="intervencion-item"><span class="quen">Dª. Teresa Varela Fisteus</span> <span class="partido" style="background:#329C3E;color:#000000">CxG</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=10383s" target="_blank" rel="noopener">2:53:03</a>: Apoiou a medida, cualificando de incomprensible que a gardería dun polígono industrial non teña uns horarios acordes aos dos traballadores.</div>
+  <div class="intervencion-item"><span class="quen">D. Avelino Souto Rozados</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">1.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=10431s" target="_blank" rel="noopener">2:53:51</a>: Anunciou o voto en contra, aclarando que o centro se adapta á demanda e que só houbo unha solicitude para o horario de tarde. Defendeu a xestión da Xunta destacando a gratuidade das escolas infantís en Galicia.</div>
+  <div class="intervencion-item"><span class="quen">D. Francisco Xavier Vilariño Taboada</span> <span class="partido" style="background:#76B2E1;color:#000000">BNG</span> <span class="quenda">2.ª quenda</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=10708s" target="_blank" rel="noopener">2:58:28</a>: Calificou de 'vergonza' a resposta do goberno. Sinalou que a atención é boa, pero o problema é de conciliación real para as familias que traballan máis alá das 17:30.</div>
+  <div class="intervencion-item"><span class="quen">D. José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span> <span class="quenda">peche</span> <a class="quenda-min" href="https://youtube.com/watch?v=2RnncqTpMEQ&t=10900s" target="_blank" rel="noopener">3:01:40</a>: Defendeu as visitas do goberno ás parroquias fronte á crítica de Ariadna. Sobre a gardería, insistiu en que só unha familia pediu o horario ampliado e que se se pide para o curso seguinte se abrirá. Acusou o BNG de facer campaña electoral a favor de Pontón.</div>
+</div>
+  
+  <div class="votacion"><div class="vot-head"><span class="result-badge result-rejected">Rexeitado</span><span class=vot-forma>por maioría</span></div><table class="vote-table vot-grupos"><tr><th>Grupo</th><th>Voto</th></tr><tr><td class="vot-grupo" style="background:rgba(11,178,255,.13);border-left:5px solid #0BB2FF">PP</td><td class='vot-sentido vote-no'>En contra</td></tr><tr><td class="vot-grupo" style="background:rgba(50,156,62,.13);border-left:5px solid #329C3E">CxG</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(243,25,18,.13);border-left:5px solid #F31912">PSOE</td><td class='vot-sentido vote-yes'>A favor</td></tr><tr><td class="vot-grupo" style="background:rgba(118,178,225,.13);border-left:5px solid #76B2E1">BNG</td><td class='vot-sentido vote-yes'>A favor</td></tr></table><div class="vot-video"><a href="https://youtube.com/watch?v=2RnncqTpMEQ&t=11205s" target="_blank" rel="noopener">▶ Ver a votación no vídeo · 3:06:45</a></div></div>
+  
+  
+  
+  <table class="punto-speakers"><thead><tr><th>Falante</th><th>Partido</th><th>Tempo</th></tr></thead><tbody><tr><td>José Crespo Iglesias</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>6:31</td></tr><tr><td>Ariadna Fernández González</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>4:30</td></tr><tr><td>Avelino Souto Rozados</td><td><span class="partido" style="background:#0BB2FF;color:#000000">PP</span></td><td>3:54</td></tr><tr><td>Mario López González</td><td><span class="partido" style="background:#F31912;color:#000000">PSOE</span></td><td>2:59</td></tr><tr><td>Francisco Xavier Vilariño Taboada</td><td><span class="partido" style="background:#76B2E1;color:#000000">BNG</span></td><td>2:58</td></tr><tr><td>Teresa Varela Fisteus</td><td><span class="partido" style="background:#329C3E;color:#000000">CxG</span></td><td>0:44</td></tr></tbody></table>
+</div>
+
+<div class="rogos-section" id="rogos">
+  <h3>Rogos e Preguntas</h3>
+<div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 1</span><p><span class="rp-quen">Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta á concelleira de Facenda a débeda do Concello a data 27 de outubro de 2023.</p></div><div class="rp-a"><span class="rp-tag">Resposta</span><p><span class="rp-quen">José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span>: Resposta por escrito</p></div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 2</span><p><span class="rp-quen">Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta á concelleira de Educación cando pagarán as bolsas complementarias e a que se debe o retraso.</p></div><div class="rp-a rp-sen">Sen resposta rexistrada</div></div><div class="rp-item"><div class="rp-q rp-rogo"><span class="rp-tag">Rogo 3</span><p><span class="rp-quen">Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pide ao alcalde unha desculpa por cualificar de chiste e indocumentados a súa proposta en marzo, que o alcalde asumiu en setembro.</p></div><div class="rp-a"><span class="rp-tag">Resposta</span><p><span class="rp-quen">José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span>: Quere o centro de saúde vello para o Concello e pide que llo cedan arranxado; explica xestións coa Seguridade Social.</p></div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 4</span><p><span class="rp-quen">Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta ao alcalde se considera que o centro de saúde actual está en semirruínas.</p></div><div class="rp-a"><span class="rp-tag">Resposta</span><p><span class="rp-quen">José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span>: O alcalde explica que o edificio precisa de obras e que o queren arranxado, mencionando que &#x27;mete agua&#x27; e &#x27;apuntalando por dentro&#x27; resolveríase.</p></div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 5</span><p><span class="rp-quen">Ángel Álvarez García</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta ao alcalde que Administración é responsable do estado de semirruínas do ambulatorio.</p></div><div class="rp-a"><span class="rp-tag">Resposta</span><p><span class="rp-quen">José Crespo Iglesias</span> <span class="partido" style="background:#0BB2FF;color:#000000">PP</span>: O alcalde explica que a Xunta debe devolver o edificio á Seguridade Social do Estado en perfecto estado antes de que esta o ceda ao Concello.</p></div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 6</span><p><span class="rp-quen">Mario López González</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta á concelleira de Educación o motivo para negar espazo e proxector para charlas sobre autismo.</p></div><div class="rp-a rp-sen">Sen resposta rexistrada</div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 7</span><p><span class="rp-quen">Mario López González</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta ao concelleiro de Urbanismo cando farán as obras para adaptar as beirarrúas e resolver as queixas veciñais.</p></div><div class="rp-a rp-sen">Sen resposta rexistrada</div></div><div class="rp-item"><div class="rp-q rp-pregunta"><span class="rp-tag">Pregunta 8</span><p><span class="rp-quen">Mario López González</span> <span class="partido" style="background:#F31912;color:#000000">PSOE</span>: Pregunta ao concelleiro de Urbanismo se o Concello buscou aparcadoiro para camións que non interfira coa seguridade dos peóns.</p></div><div class="rp-a rp-sen">Sen resposta rexistrada</div></div>
+</div>
+
+<div class="closing">
+  <div class="closing-text">
+    <p>E non habendo máis asuntos que tratar, a Presidencia levantou a sesión.</p>
+  </div>
+</div>
+
+<div class="speakers-section">
+  <h3>Intervencions por falante</h3>
+  <div class="speaker-row">
+    <div class="speaker-name">José Crespo Iglesias</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:100.0%"></div></div>
+    <div class="speaker-stats">38m 35s &middot; 292 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Avelino Souto Rozados</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:86.1%"></div></div>
+    <div class="speaker-stats">33m 14s &middot; 110 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Francisco Xavier Vilariño Taboada</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:62.8%"></div></div>
+    <div class="speaker-stats">24m 13s &middot; 65 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Alba Forno Crespo</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:61.4%"></div></div>
+    <div class="speaker-stats">23m 40s &middot; 59 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Rafael Luis Cuiña Aparicio</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:30.4%"></div></div>
+    <div class="speaker-stats">11m 44s &middot; 46 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Ariadna Fernández González</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:27.1%"></div></div>
+    <div class="speaker-stats">10m 26s &middot; 49 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Ángel Álvarez García</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:17.9%"></div></div>
+    <div class="speaker-stats">6m 54s &middot; 26 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Teresa Varela Fisteus</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:15.1%"></div></div>
+    <div class="speaker-stats">5m 48s &middot; 19 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Mario López González</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:14.8%"></div></div>
+    <div class="speaker-stats">5m 42s &middot; 31 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Pablo Areán González</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:14.5%"></div></div>
+    <div class="speaker-stats">5m 35s &middot; 18 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Raquel Lorenzo Fernández</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:5.8%"></div></div>
+    <div class="speaker-stats">2m 15s &middot; 5 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Miguel Medela Dobarro</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:5.3%"></div></div>
+    <div class="speaker-stats">2m 01s &middot; 10 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Iria Fernández González</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:3.0%"></div></div>
+    <div class="speaker-stats">1m 08s &middot; 4 interv.</div>
+  </div>
+  <div class="speaker-row">
+    <div class="speaker-name">Secretaría municipal</div>
+    <div class="speaker-bar-wrap"><div class="speaker-bar" style="width:1.3%"></div></div>
+    <div class="speaker-stats">0m 29s &middot; 6 interv.</div>
+  </div>
+</div>
+
+<footer><p class="pe-ia">Lalín en Pleno: documento non oficial elaborado con intelixencia artificial (Pro, Flash, Gemini) e revisión humana parcial. Non substitúe a acta do Concello nin ten validez legal. Para avisar dun erro, usa o botón «Avisar dun erro». O tema e a función de cada punto son clasificación automática. 19 cifras desta acta decidíronas dous modelos de IA que coincidiron, sen revisión dunha persoa. Como control, unha persoa comprobou 100 cifras deste tipo en todas as actas: 98 estaban ben. 8 comprobacións desta acta (votacións, saídas ou puntos que podían faltar) fixéronas dous modelos de IA que coincidiron, sen revisión dunha persoa.</p><p>Lalín en Pleno &middot; distritoZero &middot; Pleno do 2023-10-27</p></footer>
+
+</div>
+<script>
+(() => {
+  const PLENO = "2023-10-27", URL_ENVIO = "https://formspree.io/f/mrpkazpo", DATOS = "Le o aviso a persoa responsable de Lalín en Pleno. Envíase a través de Formspree, que o garda nos Estados Unidos. Non poñas datos persoais.";
+  async function enviar(aviso) {
+    const corte = new AbortController(), reloxo = setTimeout(() => corte.abort(), 15000);
+    try {
+      const r = await fetch(URL_ENVIO, {method: 'POST', signal: corte.signal,
+        headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify(aviso)});
+      if (!r.ok) throw new Error('resposta ' + r.status);
+    } finally { clearTimeout(reloxo); }
+  }
+
+  function poñer(despoisDe, sitio, pregunta, n) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'avisar-btn'; b.textContent = 'Avisar dun erro';
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Avisar dun erro: ' + sitio);
+    const c = document.createElement('form');
+    c.className = 'avisar'; c.hidden = true;
+    c.innerHTML = `<label for="av${n}"></label><textarea id="av${n}" maxlength="2000"></textarea>
+      <small>Non fai falta que deas o teu nome. Se sabes o minuto do vídeo, axuda. <span class="datos"></span></small>
+      <input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <button class="enviar">Enviar</button><p class="estado" role="status"></p>`;
+    c.querySelector('label').textContent = pregunta; c.querySelector('.datos').textContent = DATOS;
+    const t = c.querySelector('textarea'), e = c.querySelector('.enviar'), s = c.querySelector('.estado');
+    b.onclick = () => { c.hidden = !c.hidden; b.setAttribute('aria-expanded', String(!c.hidden)); if (!c.hidden) t.focus(); };
+    c.onsubmit = async ev => {
+      ev.preventDefault();
+      const texto = t.value.trim();
+      if (!texto) { s.textContent = 'Escribe que está mal.'; t.focus(); return; }
+      e.disabled = true; t.readOnly = true; s.textContent = 'Enviando…';
+      try {
+        await enviar({_subject: `Erro no pleno ${PLENO} · ${sitio}`, pleno: PLENO, sitio, texto, _gotcha: c.querySelector('[name=_gotcha]').value});
+        t.value = ''; s.textContent = '✓ Recibido, grazas. Comprobarémolo.';
+      } catch {
+        s.textContent = 'Non se puido enviar. O teu texto segue aquí: téntao outra vez.';
+      } finally { e.disabled = false; t.readOnly = false; }
+    };
+    despoisDe.after(b, c);
+  }
+
+  let n = 0;
+  document.querySelectorAll('.point[id^=punto]').forEach(p => {
+    const num = p.id.slice(5), ref = p.querySelector('.youtube-ref') || p.querySelector('.point-title');
+    poñer(ref, 'Punto ' + num, 'Que está mal no punto ' + num + '?', n++);
+  });
+  const r = document.querySelector('#rogos');
+  if (r) poñer(r.matches('h1,h2,h3,h4') ? r : (r.querySelector('h2,h3,.point-title') || r.firstElementChild), 'Rogos e preguntas', 'Que está mal nos rogos e preguntas?', n++);
+  const a = document.querySelector('.attendance h3');
+  if (a) poñer(a, 'Asistentes', 'Que está mal na lista de asistentes?', n++);
+})();
+</script>
+<style id="pel-dz">
+  :root {
+    --dz-anil: #3f3db0; --dz-anil-escuro: #2f2d96; --dz-verde: #83cfa0;
+    --dz-m1: #cfeadb; --dz-m2: #ece5c4; --dz-m3: #d5dcf3; --dz-m4: #ead6d3;
+    --bg: #ffffff; --card: #ececea; --border: #cfcfd6;
+    --text: #22222e; --text2: #5b5c69; --gris-texto: #5b5c69; --gris-claro: #f4f4f2;
+    --carbon: #22222e; --accent: var(--dz-anil); --accent2: var(--dz-anil);
+    --dz-ligazon: #3f3db0;
+    --coral: #3f3db0; --teal-escuro: #3f3db0; --teal-medio: #3f3db0; --ouro: #83cfa0;
+  }
+
+  body { padding: 0 0 2rem; background: var(--bg); color: var(--text); }
+  .container { max-width: 880px; padding: 0 1.25rem; }
+  /* Cabeceira: bloque anil, cantos rectos, título grande (pp-cab__texto) */
+  header { background: var(--dz-anil); color: #fff; border: 0; border-radius: 0;
+    margin: 0 -1.25rem 2rem; padding: 3.2rem 2.2rem 2rem; min-height: 15rem;
+    display: flex; flex-direction: column; justify-content: flex-end; }
+  header::after { display: none; }
+  header h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); font-weight: 800; line-height: 1.05;
+    letter-spacing: -.035em; margin: .4rem 0 .9rem; text-wrap: balance; max-width: 85%; }
+  header p { opacity: 1; font-weight: 400; font-size: .9rem; }
+  .subtitulo-ia { order: -1; font-size: .9rem; }
+  .logo-mark { top: 1.6rem; right: 2rem; width: 72px; height: 72px; }
+
+  /* Bloques: cartón plano, sen bordo nin radio (dz-prox__un) */
+  .stat-card, .toc, .attendance, .apertura, .point, .rogos-section, .closing,
+  .speakers-section, .fiabilidade, .notas-incerteza { background: var(--card); border: 0; border-radius: 0; box-shadow: none; }
+  /* Cifras da cabeceira: mosaico (dz-cifras) */
+  .stats-grid { gap: 1rem; }
+  .stat-card { text-align: left; padding: 1.3rem 1.4rem; background: var(--dz-m1); }
+  .stat-card:nth-child(2) { background: var(--dz-m2); }
+  .stat-card:nth-child(3) { background: var(--dz-m3); }
+  .stat-card .value { color: var(--text); font-size: clamp(1.5rem, 5vw, 2.2rem); font-weight: 700; letter-spacing: -.03em;
+    line-height: 1.15; white-space: nowrap; }
+  .stat-card .label { color: var(--text); text-transform: none; letter-spacing: 0; font-size: .85rem; font-weight: 400; }
+
+  .toc h3, .attendance h3, .rogos-section h3, .speakers-section h3, .notas-incerteza h3 {
+    font-size: 1.45rem; font-weight: 700; letter-spacing: -.02em; color: var(--text); }
+  .toc a { color: var(--dz-ligazon); }
+  .toc a:hover { color: var(--text); }
+  .attendance .group-label { color: var(--text); }
+
+  .point { padding: 2rem 2rem 1.6rem; margin-bottom: 1.25rem; border-top: 6px solid var(--dz-anil); }
+  .point-title { font-size: 1.35rem; line-height: 1.25; letter-spacing: -.015em; color: var(--text); }
+  .point-prose { text-align: left; font-size: .95rem; }
+  .point-prose strong { color: var(--text); }
+  .section-label { color: var(--text2); border-top-color: var(--border); }
+
+  /* Cita: bordo verde groso (dz-cita) */
+  .cita-literal { background: transparent; border-left: 8px solid var(--dz-verde); border-radius: 0;
+    font-size: 1.05rem; font-style: normal; font-weight: 300; line-height: 1.45; padding: .3rem 0 .3rem 1.2rem; color: var(--text); }
+
+  /* Etiquetas e partidos: rectas */
+  .partido, .result-badge, .tema-badge, .quenda, .vot-marca, .confianza-media, .confianza-baixa,
+  .vot-cifra, .nota-incerteza-punto, .quorum-warning, .abrir-detalle { border-radius: 0; }
+  .eixo { border-radius: 0; }
+  .eixo.tema, .eixo.tema small { color: #22222e; }
+  .quenda-min, .detalle summary, .abrir-detalle { color: var(--dz-ligazon); }
+
+  .vote-table th { background: var(--gris-claro); }
+  .vote-table th, .vote-table td { border-color: var(--border); }
+  .vot-ausente td { background: transparent; }
+
+  /* Ligazóns ao vídeo: botón anil pequeno (dz-boton) */
+  .youtube-ref a, .vot-video a { color: var(--dz-ligazon); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Rogos e preguntas: mosaico pastel en vez de coral/ouro/teal */
+  .rp-q, .rp-a { border-radius: 0; }
+  .rp-q { background: var(--dz-m2); border-left: 6px solid #c9b25a; }
+  .rp-q.rp-rogo { background: var(--dz-m4); border-left-color: #c58b84; }
+  .rp-a { background: var(--dz-m1); border-left-color: var(--dz-verde); }
+  .rp-a.rp-sen { background: transparent; border-left-color: var(--border); }
+  .rp-tag { color: var(--text); }
+
+  .closing { font-style: normal; }
+  .speaker-bar-wrap { background: var(--bg); border-radius: 0; }
+  .speaker-bar { background: var(--dz-anil); border-radius: 0; }
+  .speaker-name { color: var(--text); }
+
+  /* Aviso de IA e fiabilidade */
+  .aviso-fiabilidade { border: 0; border-left: 8px solid var(--dz-verde); border-radius: 0; background: var(--dz-m1); }
+  .fiab-cifra { border: 0; border-radius: 0; background: var(--bg); }
+  .fiab-valor { color: var(--text); }
+  .fiabilidade a { color: var(--dz-ligazon); }
+
+  /* Caixa «Avisar dun erro» (compartido/avisar_erro.py) */
+  .avisar-btn { border-radius: 0; border: 1.5px solid var(--dz-anil); font-weight: 600; }
+  .avisar-btn:hover, .avisar-btn:focus-visible { background: var(--dz-verde); border-color: var(--dz-verde); color: #22222e; }
+  .avisar { border: 0; border-left: 6px solid var(--dz-anil); border-radius: 0; background: var(--card); }
+  .avisar textarea { border-radius: 0; }
+  .avisar .enviar { background: var(--dz-anil); color: #fff; border-radius: 0; font-weight: 600; }
+  .avisar .enviar:hover { background: var(--dz-anil-escuro); }
+
+  footer { border-top: 0; color: var(--text2); }
+  footer a { color: var(--dz-ligazon); }
+
+  /* Accesibilidade (auditar_contraste.py, 2026-12-18) */
+  /* chips de partido: texto negro puro (o #111 dá 4,46:1 sobre o vermello do PSOE; branco, 2,4:1 sobre PP) */
+  .partido[style] { color: #000 !important; }
+  .attendance .quorum-badge { color: #7a5c05; }  /* era #b08d57: 2,6:1 sobre o cartón */
+
+  @media (max-width: 600px) {
+    .container { padding: 0 .75rem; }
+    header { margin: 0 -.75rem 1.2rem; padding: 2.2rem 1.1rem 1.3rem; min-height: 12rem; }
+    header h1 { max-width: 100%; }
+    .logo-mark { top: .9rem; right: .9rem; width: 40px; height: 40px; }
+    .point { padding: 1.2rem 1rem; }
+  }
+
+  :root {
+    --v-si-bg: #cfeadb; --v-si-tx: #1b5a38; --v-si-forte: #2f9a63;
+    --v-non-bg: #ead6d3; --v-non-tx: #7a2e26; --v-non-forte: #b5544a;
+    --v-abs-bg: #ece5c4; --v-abs-tx: #5c4d10; --v-abs-forte: #b39a3a;
+    --v-div-bg: #d5dcf3; --v-div-tx: #2f2d96; --v-div-forte: #6f6dd0;
+    --v-res-si: #1f6e45; --v-res-non: #9c4036;
+  }
+
+  .votacion { margin: 1rem 0 1.2rem; }
+  .vot-grupos { max-width: none; width: 100%; border-collapse: collapse; }
+  .vot-grupos tr:has(th) { display: none; }
+  .vot-grupos td { text-align: left; }
+  .vot-grupos td.vot-sentido, .vot-ausente td:last-child { border: 0 !important; }
+  /* a barra da cor do partido (estilo en liña) queda sempre */
+  .vot-grupos td.vot-grupo { border-top: 0; border-right: 0; border-bottom: 0; }
+  .vot-grupos td.vot-grupo { color: var(--text) !important; font-weight: 700; font-size: .85rem; }
+  .vot-forma { color: var(--text); font-size: .9rem; }
+  .vot-video { margin-top: .6rem; }
+  .vote-yes { --c-bg: var(--v-si-bg); --c-tx: var(--v-si-tx); --c-f: var(--v-si-forte); }
+  .vote-no { --c-bg: var(--v-non-bg); --c-tx: var(--v-non-tx); --c-f: var(--v-non-forte); }
+  .vote-abst { --c-bg: var(--v-abs-bg); --c-tx: var(--v-abs-tx); --c-f: var(--v-abs-forte); }
+  .vote-split { --c-bg: var(--v-div-bg); --c-tx: var(--v-div-tx); --c-f: var(--v-div-forte); font-style: normal; }
+  .vote-unknown { --c-bg: transparent; --c-tx: var(--text2); --c-f: var(--border); font-style: italic; }
+  .vot-sentido { background: var(--c-bg) !important; color: var(--c-tx) !important; }
+  .vot-ausente td { color: var(--text2) !important; font-style: italic; font-weight: 400; }
+  /* Distintivo solto (Sen votación, Retirada), fóra de .votacion: igual nas tres */
+  .result-badge.result-info:not(.vot-head .result-badge) { border-radius: 0; background: transparent; color: var(--text);
+    box-shadow: inset 0 0 0 1.5px var(--text2); padding: .3rem .9rem; font-weight: 700; font-size: .85rem; }
+
+  :root { --s-si: #7fb894; --s-non: #cf948c; --s-abs: #c9b56e; --s-div: #9d9bdc; }
+
+  .vote-yes { --s: var(--s-si); } .vote-no { --s: var(--s-non); } .vote-abst { --s: var(--s-abs); }
+  .vote-split { --s: var(--s-div); } .vote-unknown { --s: transparent; }
+  .votacion { max-width: 480px; margin: .8rem 0 1rem; }
+  .vot-head { gap: .6rem; margin-bottom: .35rem; align-items: baseline; }
+  .vot-head .result-badge { background: none !important; padding: 0; border-radius: 0; font-size: 1rem;
+    font-weight: 800; color: var(--text); }
+  .vot-head .result-badge::before { content: ''; display: inline-block; width: .7rem; height: .7rem;
+    margin-right: .45rem; background: var(--r, var(--text2)); }
+  .result-approved { --r: var(--s-si); } .result-rejected { --r: var(--s-non); }
+  .vot-forma { font-size: .85rem; color: var(--text2); }
+  .vot-grupos tr { border-bottom: 1px solid var(--border); }
+  .vot-grupos tr:last-child { border-bottom: 0; }
+  .vot-grupos td { padding: .28rem .6rem; font-size: .85rem; line-height: 1.35; vertical-align: middle; }
+  .vot-grupos td.vot-grupo { width: 42%; background-color: transparent !important; border-left-width: 4px !important;
+    font-weight: 600; }
+  .vot-grupos td.vot-sentido { font-weight: 500; color: var(--text) !important; background: transparent !important; }
+  .vote-unknown { font-style: italic; }
+  .vot-video { margin-top: .4rem; font-size: .8rem; }
+
+  /* D3 «Tinte»: recheo moi lixeiro (35 %) e texto na tinta do sentido */
+  .vot-grupos td.vot-sentido { background: color-mix(in srgb, var(--c-bg) 45%, transparent) !important;
+    color: var(--c-tx) !important; font-weight: 600; }
+  .vote-unknown { background: transparent !important; color: var(--text2) !important; }
+
+  .votacion { max-width: none; }
+
+  /* E4 «Resultado ao lado»: resultado e vídeo nunha columna estreita, lista de D3 na outra */
+  .votacion { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(0, 2.2fr); column-gap: 1.6rem;
+    align-items: start; }
+  .vot-head { grid-column: 1; grid-row: 1; flex-direction: column; align-items: flex-start; gap: .15rem; margin: 0; }
+  .vot-head .result-badge { font-size: 1.15rem; }
+  .vot-video { grid-column: 1; grid-row: 2; margin-top: .5rem; }
+  .vot-grupos { grid-column: 2; grid-row: 1 / span 2; }
+  @media (max-width: 600px) {
+    .votacion { display: block; }
+    .vot-head { flex-direction: row; align-items: baseline; gap: .6rem; margin-bottom: .35rem; }
+  }
+
+  .rogos-section .rp-item { margin: 0 0 1.1rem; }
+  .rp-q, .rp-a { border-radius: 0; font-size: .9rem; line-height: 1.55; }
+  .rp-q.rp-rogo, .rp-q.rp-pregunta, .rp-q { background: none; border-left: 0; }
+  .rp-a { background: none; border-left: 0; }
+  .rp-tag { display: block; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+    opacity: 1; margin-bottom: .15rem; }
+  .rp-q .rp-tag { color: var(--rq-tx); }
+  .rp-a .rp-tag { color: var(--ra-tx); }
+  .rp-quen { font-weight: 700; color: var(--text); }
+  .rp-q .partido, .rp-a .partido { margin: 0 0 0 .35rem; }
+  .rp-a.rp-sen { background: none; color: var(--text2); font-style: italic; font-size: .82rem; }
+  :root { --rq: #3f3db0; --rq-bg: #e3e7f7; --rq-tx: #3f3db0; --ra: #5fae80; --ra-bg: #e2f2e9; --ra-tx: #2c6e49; }
+
+  /* R3 «Par»: pregunta á esquerda e resposta á dereita, mesma altura; en móbil, unha debaixo da outra */
+  .rogos-section .rp-item { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+  .rp-item > .rp-q { background: var(--rq-bg); border-top: 4px solid var(--rq); padding: .6rem .9rem; }
+  .rp-item > .rp-a { background: var(--ra-bg); border-top: 4px solid var(--ra); padding: .6rem .9rem; margin: 0; }
+  .rp-item > .rp-a + .rp-a { grid-column: 2; }
+  .rp-item > .rp-a.rp-sen { background: none; border-top: 4px dashed var(--border); display: flex; align-items: center; }
+  @media (max-width: 600px) { .rogos-section .rp-item { grid-template-columns: 1fr; } .rp-item > .rp-a + .rp-a { grid-column: 1; } }
+</style>
+</body>
+</html>

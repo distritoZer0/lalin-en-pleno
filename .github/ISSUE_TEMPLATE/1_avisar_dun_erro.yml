@@ -1,0 +1,23 @@
+name: Avisar dun erro
+description: Algo do texto dun pleno non é o que se dixo.
+title: "Erro no pleno do "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazas por avisar. **Este aviso é público:** non poñas teléfonos, correos nin datos persoais.
+  - type: input
+    id: pleno
+    attributes:
+      label: De que pleno é?
+      placeholder: 30-01-2026
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: Que está mal?
+      description: Podes poñer varios erros. Di o punto e, se o sabes, o minuto do vídeo.
+      placeholder: "Punto 9: o BNG non votou en contra, abstívose (2:31:10)"
+    validations:
+      required: true
